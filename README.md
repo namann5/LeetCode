@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/namann5/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/namann5/LeetCode/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/namann5/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0047-permutations-ii](https://github.com/namann5/LeetCode/tree/master/0047-permutations-ii) |
 | [0053-maximum-subarray](https://github.com/namann5/LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/namann5/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/namann5/LeetCode/tree/master/0056-merge-intervals) |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/namann5/LeetCode/tree/master/0015-3sum) |
+| [0047-permutations-ii](https://github.com/namann5/LeetCode/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/namann5/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/namann5/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/namann5/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -742,6 +744,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/namann5/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/namann5/LeetCode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/namann5/LeetCode/tree/master/0039-combination-sum) |
+| [0047-permutations-ii](https://github.com/namann5/LeetCode/tree/master/0047-permutations-ii) |
 | [0093-restore-ip-addresses](https://github.com/namann5/LeetCode/tree/master/0093-restore-ip-addresses) |
 | [0113-path-sum-ii](https://github.com/namann5/LeetCode/tree/master/0113-path-sum-ii) |
 | [0494-target-sum](https://github.com/namann5/LeetCode/tree/master/0494-target-sum) |
