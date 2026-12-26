@@ -686,6 +686,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/namann5/LeetCode/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/namann5/LeetCode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/namann5/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/namann5/LeetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/namann5/LeetCode/tree/master/0189-rotate-array) |
@@ -737,6 +738,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/namann5/LeetCode/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/namann5/LeetCode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/namann5/LeetCode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/namann5/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0486-predict-the-winner](https://github.com/namann5/LeetCode/tree/master/0486-predict-the-winner) |
